@@ -2,7 +2,7 @@
 
 <p><picture><source media="(max-width: 600px)" srcset="assets/flow-phone.svg"><img src="assets/flow.svg" width="100%" align="top" alt="divider"></picture></p>
 
-<p><img src="assets/profile.svg" width="100%" align="top" alt="Mohammed Yasser Rachih, Junior Data Engineer in Casablanca. Python, Spark, Kafka, Airflow, SQL."></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile.svg"><img src="assets/profile.svg" width="100%" align="top" alt="Mohammed Yasser Rachih, Junior Data Engineer in Casablanca. Python, Spark, Kafka, Airflow, SQL."></picture></p>
 
 <p><picture><source media="(max-width: 600px)" srcset="assets/flow-phone.svg"><img src="assets/flow.svg" width="100%" align="top" alt="divider"></picture></p>
 
