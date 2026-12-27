@@ -1,58 +1,17 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg">
-  <img src="assets/signature-light.svg" width="100%" alt="Mohammed Yasser Rachih. Wrong letters leave the name and land in a box called quarantine.">
-</picture>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/room-dark.svg"><img src="assets/room-light.svg" width="100%" alt="Pixel art room: a sign says Yasser Rachih, a screen shows a data pipeline, a cat sleeps on the floor."></picture></p>
 
-# Bad rows stop here.
+<p><picture><source media="(max-width: 600px)" srcset="assets/flow-phone.svg"><img src="assets/flow.svg" width="100%" align="top" alt="divider"></picture></p>
 
-I'm a **Junior Data Engineer** in Casablanca. I build pipelines that check data before anyone relies on it, with Python, Spark, Kafka and Airflow. I have a Master's in Big Data & Data Science from FSBM Casablanca (2024–2026).
+<p><img src="assets/profile.svg" width="100%" align="top" alt="Mohammed Yasser Rachih, Junior Data Engineer in Casablanca. Python, Spark, Kafka, Airflow, SQL."></p>
 
-<a href="https://yassser0.github.io/MohammedYasserRachih/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" height="36" alt="Portfolio"></picture></a>&nbsp;
-<a href="https://www.linkedin.com/in/mohammedyasserrachih/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="36" alt="LinkedIn"></picture></a>&nbsp;
-<a href="https://yassser0.github.io/MohammedYasserRachih/assets/CV_Mohammed_Yasser_Rachih_EN.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-cv-dark.svg"><img src="assets/link-cv-light.svg" height="36" alt="CV (PDF)"></picture></a>
+<p><picture><source media="(max-width: 600px)" srcset="assets/flow-phone.svg"><img src="assets/flow.svg" width="100%" align="top" alt="divider"></picture></p>
 
-## [End-to-End Data Lakehouse Platform](https://github.com/yassser0/End-to-End-Data-Lakehouse-Platform)
+<p><picture><source media="(max-width: 600px)" srcset="assets/projects-top-phone.svg"><img src="assets/projects-top.svg" width="100%" align="top" alt="Projects"></picture><a href="https://github.com/yassser0/End-to-End-Data-Lakehouse-Platform"><picture><source media="(max-width: 600px)" srcset="assets/projects-lake-phone.svg"><img src="assets/projects-lake.svg" width="50%" align="top" alt="Data Lakehouse: checks shop orders and puts bad rows in quarantine. PySpark, Delta Lake, Airflow."></picture></a><a href="https://github.com/yassser0/SERVICE_OPTIMISATION_TERMINALE_MARSA_MAROC"><picture><source media="(max-width: 600px)" srcset="assets/projects-yard-phone.svg"><img src="assets/projects-yard.svg" width="50%" align="top" alt="Yard Optimiser: places containers so fewer have to be moved twice. Spark, FastAPI, React."></picture></a><a href="https://github.com/yassser0/SERVICE_ANALYSE_MONITORING_OPERATIONS_PORTUAIRES"><picture><source media="(max-width: 600px)" srcset="assets/projects-port-phone.svg"><img src="assets/projects-port.svg" width="50%" align="top" alt="Port Monitoring: finds anomalies in a stream of simulated sensors. Kafka, FastAPI, Postgres."></picture></a><a href="https://github.com/yassser0/scan_conteneur"><picture><source media="(max-width: 600px)" srcset="assets/projects-scan-phone.svg"><img src="assets/projects-scan.svg" width="50%" align="top" alt="Container Scan: reads container numbers in photos and checks them. YOLO, EasyOCR, Flask."></picture></a></p>
 
-<a href="https://github.com/yassser0/End-to-End-Data-Lakehouse-Platform">
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/lakehouse-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/lakehouse-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/lakehouse-dark.svg">
-  <img src="assets/lakehouse-light.svg" width="100%" alt="Example orders: three valid rows go to silver, three others go to quarantine as INVALID_QUANTITY, INVALID_ORDER_DATE and INVALID_ORDER_STATUS.">
-</picture>
-</a>
+<p><picture><source media="(max-width: 600px)" srcset="assets/flow-phone.svg"><img src="assets/flow.svg" width="100%" align="top" alt="divider"></picture></p>
 
-A daily pipeline for an online shop's orders, customers and products. Each order is checked before it reaches the reports, and a rejected one keeps the reason it failed. Airflow runs the seven steps, from the CSV files to PostgreSQL and a Streamlit dashboard. The shop data is generated, with errors added on purpose.
+<p><picture><source media="(max-width: 600px)" srcset="assets/activity-phone.svg"><img src="assets/activity.svg" width="100%" align="top" alt="My contribution graph for the last year, with a small ship firing at the active days. Below: stars, contributions, public repos and followers on GitHub."></picture></p>
 
-`PySpark` `Delta Lake` `Airflow` `PostgreSQL` `Streamlit` `Docker`
+<p><picture><source media="(max-width: 600px)" srcset="assets/flow-phone.svg"><img src="assets/flow.svg" width="100%" align="top" alt="divider"></picture></p>
 
-## Built during my internship at Marsa Maroc
-
-From March to July 2026 I worked on data and software for port operations.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/yassser0/SERVICE_OPTIMISATION_TERMINALE_MARSA_MAROC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/yard-dark.svg"><img src="assets/yard-light.svg" width="100%" alt="A container that leaves on day 2 goes on one that leaves on day 3, not on one that leaves on day 1."></picture></a>
-<br><b><a href="https://github.com/yassser0/SERVICE_OPTIMISATION_TERMINALE_MARSA_MAROC">Container yard optimiser</a></b>
-<br>Finds a place for each container so that fewer have to be moved twice, and shows the yard in 3D.
-<br><br><code>Python</code> <code>Spark</code> <code>FastAPI</code> <code>React</code>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/yassser0/SERVICE_ANALYSE_MONITORING_OPERATIONS_PORTUAIRES"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/port-dark.svg"><img src="assets/port-light.svg" width="100%" alt="A temperature line crosses 85 °C and raises a HIGH_TEMPERATURE alert."></picture></a>
-<br><b><a href="https://github.com/yassser0/SERVICE_ANALYSE_MONITORING_OPERATIONS_PORTUAIRES">Port sensor monitoring</a></b>
-<br>Reads a live stream of simulated port sensors and flags what looks wrong, such as overheating.
-<br><br><code>Kafka</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Docker</code>
-</td>
-</tr>
-</table>
-
-Also from Marsa Maroc: [**container scan**](https://github.com/yassser0/scan_conteneur), which reads a container's number from a photo and verifies its check digit, and a [**bot builder**](https://github.com/yassser0/SERVICE_BOT_MARSA_MAROC) for Telegram assistants.
-
-## In progress
-
-[**MoroccoDataHub**](https://github.com/yassser0/MoroccoDataHub) finds public datasets from data.gov.ma and the Moroccan statistics office (HCP), and uses an AI model to sort them by topic.
-
-## Certifications
-
-Oracle Certified Professional: Java SE 17 Developer · Oracle Certified Professional: MySQL 8.0 Database Administrator · Oracle Cloud Infrastructure 2025 DevOps Professional
+<p><picture><source media="(max-width: 600px)" srcset="assets/contact-top-phone.svg"><img src="assets/contact-top.svg" width="100%" align="top" alt="Contact"></picture><a href="https://yassser0.github.io/MohammedYasserRachih/"><picture><source media="(max-width: 600px)" srcset="assets/contact-portfolio-phone.svg"><img src="assets/contact-portfolio.svg" width="33.02%" align="top" alt="Portfolio, case studies"></picture></a><a href="https://www.linkedin.com/in/mohammedyasserrachih/"><picture><source media="(max-width: 600px)" srcset="assets/contact-linkedin-phone.svg"><img src="assets/contact-linkedin.svg" width="33.94%" align="top" alt="LinkedIn, get in touch"></picture></a><a href="https://yassser0.github.io/MohammedYasserRachih/assets/CV_Mohammed_Yasser_Rachih_EN.pdf"><picture><source media="(max-width: 600px)" srcset="assets/contact-cv-phone.svg"><img src="assets/contact-cv.svg" width="33.02%" align="top" alt="CV, PDF in English"></picture></a></p>
